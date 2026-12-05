@@ -1,0 +1,6 @@
+node_modules/
+*.tgz
+cf-edge-pin.json
+_tools/fullscan.json
+_tools/*.log
+.DS_Store

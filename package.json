@@ -1,0 +1,46 @@
+{
+  "name": "@minar-kotonoha/pi-cf-edge-pin",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "进程内钉住 Cloudflare 优选边缘 IP（DNS 覆盖，不改 hosts）：持续探测 amr-link.open-design.ai 的 CF 边缘，劣化时把 pi 自身的连接切到更快的边缘。",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "files": [
+    "index.ts",
+    "src/",
+    "_tools/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chengzhuo5/pi-cf-edge-pin.git"
+  },
+  "license": "MIT",
+  "author": "Dex Devlon (bxff)",
+  "keywords": [
+    "pi",
+    "pi-extension",
+    "cloudflare",
+    "dns",
+    "latency",
+    "edge-selection"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
